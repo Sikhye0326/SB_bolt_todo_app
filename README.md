@@ -63,7 +63,7 @@ supabase db push
 npm run dev
 ```
 
-브라우저에서 http://localhost:5173 으로 접속하면 앱을 확인할 수 있습니다.
+브라우저에서 https://sb-bolt-todo-app.vercel.app/으로 접속하면 앱을 확인할 수 있습니다.
 
 ## available scripts
 
